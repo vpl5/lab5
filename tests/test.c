@@ -1,6 +1,6 @@
 #include <assert.h>
 #include <stdio.h>
-#include "../src/calc.h"
+#include "../src/calculator.h"
 
 int main(void)
 {
