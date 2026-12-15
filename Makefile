@@ -6,7 +6,7 @@ all: app
 app: src/main.c src/calc.c
 	$(CC) $(CFLAGS) src/main.c src/calc.c -o app
 
-test: tests/test_calc.c src/calc.c
+test: test/test_calc.c src/calc.c
 	$(CC) $(CFLAGS) test/test_calc.c src/calc.c -o test
 	./test
 
