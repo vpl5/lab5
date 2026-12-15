@@ -9,3 +9,4 @@
 * make - приложение (app).
 * make test - тест (test) и его запуск.
 * make clean - очистка
+test
