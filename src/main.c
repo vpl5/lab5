@@ -6,6 +6,7 @@ int main(int argc, char *argv[])
 {
     if (argc > 1 && strcmp(argv[1], "--update") == 0) {
         printf("Version: 1.0.0\n");
+	return 0;
     }
 
     printf("add(2, 3) = %d\n", add(2, 3));
