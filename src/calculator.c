@@ -14,3 +14,11 @@ int neg (int a)
 {
     return -a;
 }
+
+int mul (int a, int b)
+
+{
+   return a * b;
+
+}
+
