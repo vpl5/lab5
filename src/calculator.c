@@ -1,4 +1,4 @@
-#include "calc.h"
+#include "calculator.h"
 
 int add (int a, int b)
 {
