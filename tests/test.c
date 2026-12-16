@@ -12,7 +12,7 @@ int main(void)
     assert (neg(5) == -5);
     assert (neg(-3) == 3);
     assert (neg(0) == 0);
-    assert (mul(3, 4) == 13);
+    assert (mul(3, 4) == 12);
     assert (mul(-3, 4) == -12);
     assert (mul(3, -4) == -12);
     assert (mul(-3, -4) == 12);
